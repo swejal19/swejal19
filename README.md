@@ -88,10 +88,10 @@ I'm a **Computer Engineering student and aspiring Software Engineer** who enjoys
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>💉 VaxTrack — Vaccine Tracking System</h3>
-      <p>A database-driven system concept for managing vaccine information and tracking vaccination records.</p>
-      <p><strong>Tech:</strong> Java, Spring Boot, MySQL, React</p>
-      <p><a href="https://github.com/swejal19/VaxTrack">View repository →</a></p>
+      <h3>🤖 AI Escape Room Solver </h3>
+      <p>A Web application that uses the A* Search Algorithm to automatically solve grid-based escape room puzzles while following rules such as collecting keys before opening doors.</p>
+      <p><strong>Tech:</strong> Python, Flask, HTML, CSS, JavaScript </p>
+      <p><a href="https://github.com/swejal19/AI-Escape-Room-Solver">View repository →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>📸 PhotoBooth Web App</h3>
