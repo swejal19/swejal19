@@ -25,12 +25,12 @@
 
 I'm a **Computer Engineering student and aspiring Software Engineer** who enjoys turning ideas into practical applications. I work across web development and AI/ML, and I love building projects that combine clean interfaces, useful features, and intelligent technology.
 
-💻 Interested in **Software Engineering, Full-Stack Development, and AI/ML**.
-🧠 Practising **C++ and data structures & algorithms** as part of my software engineering journey.
-🌐 Building with **JavaScript, React, Node.js, Python and FastAPI**.
-🤖 Exploring machine learning and AI-powered applications.
-🎨 Outside code, I enjoy sketching and painting.
-🚀 My current goal: keep learning, build meaningful projects, and grow as a software engineer.
+- Interested in **Software Engineering, Full-Stack Development, and AI/ML**.
+- Practising **C++ and data structures & algorithms** as part of my software engineering journey.
+- Building with **JavaScript, React, Node.js, Python and FastAPI**.
+- Exploring machine learning and AI-powered applications.
+- Outside code, I enjoy sketching and painting.
+- My current goal: keep learning, build meaningful projects, and grow as a software engineer.
 
     </td>
     <td width="25%" align="center" valign="middle">
